@@ -1,0 +1,1 @@
+var e=`stories-player:picked`;function t(){try{return globalThis.sessionStorage?.getItem(e)===`1`}catch{return!1}}function n(){try{globalThis.sessionStorage?.setItem(e,`1`)}catch{}}function r(e=new URLSearchParams(globalThis.location?.search||``)){return!globalThis.navigator?.webdriver&&e.get(`select`)!==`0`&&!t()}function i(){return!0}export{r as n,i as r,n as t};
